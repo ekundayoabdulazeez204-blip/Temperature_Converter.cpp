@@ -1,0 +1,20 @@
+
+#include <iostream>
+using namespace std;
+
+int main() {
+    // Declare variables using double for decimal precision
+    double celsius, fahrenheit;
+
+    // Ask the user to enter temperature in Celsius
+    cout << "Enter temperature in Celsius: ";
+    cin >> celsius;
+
+    // Apply the conversion formula
+    fahrenheit = (celsius * 9.0 / 5.0) + 32.0;
+
+    // Display the result
+    cout << celsius << " degrees Celsius is equal to " << fahrenheit << " degrees Fahrenheit." << endl;
+
+    return 0;
+}
